@@ -1,6 +1,6 @@
 <div align="center">
  
-<details><summary>$\color{#96c4a2}{\text{ᶜᵘᵗⁱᵉˢ}}$</summary><a>wip</a>
+<details><summary>$\color{#991e3d}{\text{ᶜᵘᵗⁱᵉˢ}}$</summary><a>wip</a>
 </details>
 
  <div align="center">
